@@ -1,9 +1,9 @@
 # Loan Repayment Tracker
 
-Version: 1.0
+Version: 2.0
 
 Purpose:
-Track outstanding loan balances, repayment activity, and loan status.
+Track loan balances, repayment activity, modifications, and closure.
 
 ---
 
@@ -15,35 +15,55 @@ _____________________
 
 ---
 
+Associated Agreement:
+
+_____________________
+
+Loan Date:
+
+_____________________
+
+---
+
+Lender:
+
+_____________________
+
+Borrower:
+
+_____________________
+
+---
+
 Loan Type
 
-[ ] Owner to Business
+[ ] Owner → Business
 
-[ ] Business to Owner
+[ ] Business → Owner
+
+[ ] Emergency Loan
 
 [ ] Other
 
 ---
 
-Original Amount
+Original Principal
+
+$_____________________
+
+Current Balance
 
 $_____________________
 
 ---
 
-Date Issued
+Interest Rate
 
 _____________________
 
 ---
 
-Interest Rate (if applicable)
-
-_____________________
-
----
-
-Repayment Schedule
+Scheduled Payoff Date
 
 _____________________
 
@@ -51,21 +71,72 @@ _____________________
 
 # Repayment Ledger
 
-| Date | Payment Amount | Principal Remaining | Notes |
-|--------|--------:|--------:|--------|
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Date | Payment | Principal Reduction | Remaining Balance | Receipt Recorded | Notes |
+|--------|--------:|--------:|--------:|:---:|--------|
+| | | | | [ ] | |
+| | | | | [ ] | |
+| | | | | [ ] | |
+| | | | | [ ] | |
+| | | | | [ ] | |
 
 ---
 
-# Current Status
+# Safeguards
 
-Current Balance:
+## Documentation Review
 
-$_____________________
+Before marking a payment:
+
+[ ] Payment Confirmed
+
+[ ] Bank Record Available
+
+[ ] Receipt Stored
+
+[ ] Balance Recalculated
+
+---
+
+## Monthly Verification
+
+[ ] Balance Verified
+
+[ ] Loan Agreement Reviewed
+
+[ ] No Missing Payments
+
+[ ] No Unauthorized Modifications
+
+Verification Date:
+
+_____________________
+
+---
+
+## Red Flags
+
+Immediately review if:
+
+- Payment amount differs from agreement
+- Loan exceeds agreed duration
+- Missing documentation exists
+- Balance calculations do not match
+
+---
+
+# Closure Checklist
+
+Before marking "Paid In Full"
+
+[ ] Principal Fully Repaid
+
+[ ] Interest Reconciled
+
+[ ] Loan Agreement Archived
+
+[ ] Records Stored
+
+[ ] Final Balance = $0.00
 
 ---
 
@@ -73,30 +144,20 @@ Status
 
 [ ] Active
 
-[ ] Paid In Full
-
 [ ] Modified
+
+[ ] Completed
 
 [ ] Defaulted
 
----
-
-# Final Notes
-
-____________________________________
-
-____________________________________
-
-____________________________________
+[ ] Archived
 
 ---
 
-# Stewardship Reminder
+Review Signature
 
-Every loan should have:
+_____________________
 
-- A Loan Request
-- A Loan Agreement
-- A Repayment Tracker
+Date
 
-If one document is missing, the loan file is incomplete.
+_____________________
