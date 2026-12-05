@@ -1,10 +1,10 @@
 # Spellcraft Pricing Worksheet
 
-A framework for transforming ideas into sustainable offerings.
+> Turning ideas into sustainable offerings.
 
 ---
 
-# Phase 1: Conception
+## Stage I — Naming the Spell
 
 Offering Name:
 
@@ -12,29 +12,23 @@ ________________________________
 
 Category:
 
-[ ] Reading
-
-[ ] Consultation
-
-[ ] Educational Resource
-
-[ ] Report
-
-[ ] Workshop
-
-[ ] Digital Product
-
-[ ] Physical Product
-
-[ ] Membership
-
-[ ] Subscription
-
-[ ] Bundle
+[ ] Reading  
+[ ] Consultation  
+[ ] Educational Resource  
+[ ] Report  
+[ ] Workshop  
+[ ] Digital Product  
+[ ] Physical Product  
+[ ] Membership  
+[ ] Subscription  
+[ ] Bundle  
+[ ] Other: ________________________
 
 ---
 
-Who Is This For?
+## Stage II — Purpose
+
+Who is this for?
 
 ________________________________
 
@@ -42,9 +36,7 @@ ________________________________
 
 ________________________________
 
----
-
-What Problem Does It Solve?
+What problem does this solve?
 
 ________________________________
 
@@ -52,9 +44,7 @@ ________________________________
 
 ________________________________
 
----
-
-Desired Outcome
+What transformation or outcome does it create?
 
 After engaging with this offering, the customer should:
 
@@ -66,173 +56,136 @@ ________________________________
 
 ---
 
-# Phase 2: Construction
+## Stage III — Ingredients
 
-List Every Component Required
+List every component required to create and deliver the offering.
 
-| Component | Time Required |
-|------------|--------------|
-|            |              |
-|            |              |
-|            |              |
-|            |              |
-|            |              |
+| Component | Hours |
+|------------|-------|
+|            |       |
+|            |       |
+|            |       |
+|            |       |
+|            |       |
 
-Total Time:
+Total Development and Delivery Hours:
 
-_______ hours
-
----
-
-# Phase 3: Valuation
-
-Base Hourly Rate
-
-$ ____________
-
-Recommended Minimum:
-
-$100/hour
+____________
 
 ---
 
-Labor Value
+## Stage IV — Valuation
 
-Hours × Hourly Rate
+Hourly Rate:
 
-$ ____________
+$____________
 
----
+Recommended Minimum: **$100/hour**
 
-Complexity Multiplier
+Labor Value:
 
-1.0 = Simple
+Total Hours × Hourly Rate
 
-1.5 = Moderate
+= $____________
 
-2.0 = Advanced
+### Complexity Rating
 
-3.0 = Highly Specialized
+| Level | Multiplier | Description |
+|-------|------------|-------------|
+| 1 | 1.0× | Simple |
+| 2 | 1.5× | Moderate |
+| 3 | 2.0× | Advanced |
+| 4 | 3.0× | Expert or highly specialized |
 
-Multiplier:
+Selected Level: ____________  
+Complexity Multiplier: ____________
 
-_________
+### Transformation Rating
 
----
+| Level | Multiplier | Description |
+|-------|------------|-------------|
+| 1 | 1.0× | Information |
+| 2 | 1.5× | Insight |
+| 3 | 2.0× | Personal growth |
+| 4 | 3.0× | Significant transformation |
 
-Transformation Multiplier
+Selected Level: ____________  
+Transformation Multiplier: ____________
 
-1.0 = Information
+### Suggested Base Price
 
-1.5 = Insight
+Labor Value  
+× Complexity Multiplier  
+× Transformation Multiplier
 
-2.0 = Personal Growth
-
-3.0 = Significant Transformation
-
-Multiplier:
-
-_________
-
----
-
-Suggested Formula
-
-Labor Value
-× Complexity
-× Transformation
-
-=
-
-Final Base Price
-
-$ ____________
+= $____________
 
 ---
 
-# Phase 4: Market Alignment
+## Stage V — Market Alignment
 
-Comparable Offerings
+Use comparable offerings as context—not as the only measure of your price.
 
-Offering 1:
+| Comparable Offering | Price |
+|---------------------|-------|
+|                     | $     |
+|                     | $     |
+|                     | $     |
 
-$ ____________
+Average Comparable Price:
 
-Offering 2:
+$____________
 
-$ ____________
+Proposed Divinium Mysterium Price:
 
-Offering 3:
-
-$ ____________
-
----
-
-Average Market Price
-
-$ ____________
+$____________
 
 ---
 
-Divinium Mysterium Price
+## Stage VI — Reality Check
 
-$ ____________
+Would I feel good delivering this at the volume my business model requires?
 
----
-
-# Phase 5: Creator Protection
-
-Would I happily deliver this product ten times at this price?
-
-[ ] Yes
-
+[ ] Yes  
 [ ] No
 
----
+Would I feel resentful at this price?
 
-Would I resent delivering this at this price?
-
-[ ] Yes
-
+[ ] Yes  
 [ ] No
 
----
+Would I feel confident quoting this price aloud?
 
-Does this price honor my expertise?
-
-[ ] Yes
-
+[ ] Yes  
 [ ] No
 
----
+Does this price honor my expertise and support business growth?
 
-Does this price support business growth?
-
-[ ] Yes
-
+[ ] Yes  
 [ ] No
 
----
+If any answer gives me pause, what needs to change?
 
-# Final Decision
+________________________________
 
-Launch Price
-
-$ ____________
+________________________________
 
 ---
 
-Future Tier Opportunities
+## Final Offering Price
 
-[ ] Premium Version
+$____________
 
-[ ] Bundle Version
+---
 
-[ ] Subscription Version
+## Expansion Opportunities
 
-[ ] Consultation Upgrade
-
-[ ] Annual Program
+[ ] Premium Version  
+[ ] Bundle  
+[ ] Membership  
+[ ] Subscription  
+[ ] Consultation Upgrade  
+[ ] Annual Program  
 
 Notes:
 
@@ -244,12 +197,10 @@ ________________________________
 
 ---
 
-# Pricing Oath
+## Pricing Oath
 
-I will not price from fear.
-
-I will not price from guilt.
-
+I will not price from fear.  
+I will not price from guilt.  
 I will not price from comparison.
 
 I will price according to value, sustainability, integrity, and the long-term health of Divinium Mysterium.
